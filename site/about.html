@@ -4,9 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>about us — not that serious run club</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
+<script>
+  (function () {
+    try {
+      document.documentElement.setAttribute('data-theme', localStorage.getItem('ntsrc-theme') || 'bw');
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'bw');
+    }
+  })();
+</script>
 </head>
 <body>
+
+<div class="theme-switcher" role="group" aria-label="pick a look">
+  <button type="button" data-set-theme="bw">b&amp;w</button>
+  <button type="button" data-set-theme="red">red</button>
+  <button type="button" data-set-theme="neon">neon</button>
+</div>
 
 <nav class="site-nav">
   <a href="index.html" class="wordmark">not that serious run club</a>
@@ -22,26 +37,30 @@
 
   <section class="hero">
     <h1>about us</h1>
-    <p class="tag">you really think the not that serious run club was serious enough to have an about us page? i mean what do you even want to know about us anyways? we're all kinda weird and reward ourselves for running by eating whatever we want.. hence us making an annual taco bell run.</p>
+    <p class="tag">you really think the not that serious run club was serious enough to have an about us page? i mean what do you even want to know about us anyways? we're all kinda weird and reward ourselves for running by eating whatever we want.. hence one of our races being an annual taco bell run.</p>
   </section>
 
   <section class="section">
-    <p>ok fine i guess we will at least give you our names and just have our first names written in plain text there haha.</p>
-    <p class="names">
-      clay<br>
-      taylor<br>
-      jillian<br>
-      logan<br>
-      jeff<br>
-      tyson
-    </p>
+    <p>ok fine i guess we will at least give you our names.</p>
+    <div class="names-scatter">
+      <span class="name-1">clay</span>
+      <span class="name-2">taylor</span>
+      <span class="name-3">jillian</span>
+      <span class="name-4">logan</span>
+      <span class="name-5">jeff</span>
+      <span class="name-6">tyson</span>
+    </div>
   </section>
 
 </main>
 
 <footer>
+  <img class="footer-logo theme-bw" src="assets/logo/footer-mark-bw.png" alt="not that serious run club logo">
+  <img class="footer-logo theme-red" src="assets/logo/footer-mark-red.png" alt="not that serious run club logo">
+  <img class="footer-logo theme-neon" src="assets/logo/footer-mark-neon.png" alt="not that serious run club logo">
   <p>not that serious run club — probably not a real 501(c)(3). find us at a taco bell near you.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

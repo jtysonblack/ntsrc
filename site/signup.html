@@ -4,9 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>sign up — not that serious run club</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
+<script>
+  (function () {
+    try {
+      document.documentElement.setAttribute('data-theme', localStorage.getItem('ntsrc-theme') || 'bw');
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'bw');
+    }
+  })();
+</script>
 </head>
 <body>
+
+<div class="theme-switcher" role="group" aria-label="pick a look">
+  <button type="button" data-set-theme="bw">b&amp;w</button>
+  <button type="button" data-set-theme="red">red</button>
+  <button type="button" data-set-theme="neon">neon</button>
+</div>
 
 <nav class="site-nav">
   <a href="index.html" class="wordmark">not that serious run club</a>
@@ -28,7 +43,6 @@
   -->
 
   <section class="hero">
-    <span class="stamp">race day is coming</span>
     <h1>the gordita gauntlet</h1>
     <p class="tag">last year we did the crunchwrap classic. this year we're stepping it up (down?) with gorditas. same bit, more mercy required.</p>
   </section>
@@ -38,17 +52,8 @@
       <img src="assets/gordita-gauntlet.png" alt="the gordita gauntlet 25k race graphic — a taco bell gordita running down a road past five taco bell locations toward a taco bell logo, with a sign reading 5 gorditas, 1 mission, no mercy">
     </div>
 
-    <div class="receipt">
-      <h3>race receipt</h3>
-      <div class="line"><span>event</span><span>gordita gauntlet 25k</span></div>
-      <div class="line"><span>distance</span><span>25k</span></div>
-      <div class="line"><span>taco bell stops</span><span>5</span></div>
-      <div class="line"><span>gorditas consumed</span><span>5 (mandatory)</span></div>
-      <div class="line total"><span>mercy</span><span>none</span></div>
-    </div>
-
     <h2>sign up below</h2>
-    <p>fill out the form, we'll figure out the rest. same deal as always — bring running shoes and an appetite.</p>
+    <p>fill out the form, we'll figure out the rest. same deal as always — bring running shoes and an appetite. dont forget there is only 40 spots available and we have alot of friends that do not take running seriously so you may want to sign up quick.</p>
 
     <div class="form-embed">
       <iframe
@@ -66,8 +71,12 @@
 </main>
 
 <footer>
+  <img class="footer-logo theme-bw" src="assets/logo/footer-mark-bw.png" alt="not that serious run club logo">
+  <img class="footer-logo theme-red" src="assets/logo/footer-mark-red.png" alt="not that serious run club logo">
+  <img class="footer-logo theme-neon" src="assets/logo/footer-mark-neon.png" alt="not that serious run club logo">
   <p>not that serious run club — probably not a real 501(c)(3). find us at a taco bell near you.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
