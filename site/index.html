@@ -1,28 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="red">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>not that serious run club</title>
 <meta name="description" content="a run club that is, in fact, not that serious.">
 <link rel="stylesheet" href="styles.css?v=2">
-<script>
-  (function () {
-    try {
-      document.documentElement.setAttribute('data-theme', localStorage.getItem('ntsrc-theme') || 'bw');
-    } catch (e) {
-      document.documentElement.setAttribute('data-theme', 'bw');
-    }
-  })();
-</script>
 </head>
 <body>
-
-<div class="theme-switcher" role="group" aria-label="pick a look">
-  <button type="button" data-set-theme="bw">b&amp;w</button>
-  <button type="button" data-set-theme="red">red</button>
-  <button type="button" data-set-theme="neon">neon</button>
-</div>
 
 <nav class="site-nav">
   <a href="index.html" class="wordmark">not that serious run club</a>
@@ -65,12 +50,9 @@
 </main>
 
 <footer>
-  <img class="footer-logo theme-bw" src="assets/logo/footer-mark-bw.png" alt="not that serious run club logo">
-  <img class="footer-logo theme-red" src="assets/logo/footer-mark-red.png" alt="not that serious run club logo">
-  <img class="footer-logo theme-neon" src="assets/logo/footer-mark-neon.png" alt="not that serious run club logo">
+  <img class="footer-logo" src="assets/logo/footer-mark-red.png" alt="not that serious run club logo">
   <p>not that serious run club — probably not a real 501(c)(3). find us at a taco bell near you.</p>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
