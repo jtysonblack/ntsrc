@@ -315,6 +315,17 @@ main {
   position: relative;
 }
 
+.receipts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 48px;
+}
+
+.receipts .receipt {
+  flex: 1 1 300px;
+  max-width: 420px;
+}
+
 .receipt::before,
 .receipt::after {
   content: "";
@@ -343,6 +354,13 @@ main {
   justify-content: space-between;
   padding: 4px 0;
   font-size: 0.95rem;
+}
+
+.receipt .line span:last-child {
+  text-align: right;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: 12px;
 }
 
 .receipt .total {
@@ -414,6 +432,28 @@ main {
   max-width: 340px;
   margin: 3vh 0;
   transform: rotate(-2deg);
+}
+
+.past-runs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4vh 48px;
+  align-items: flex-start;
+}
+
+.past-run {
+  flex: 1 1 260px;
+  max-width: 340px;
+}
+
+.past-run .event-graphic img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.past-year {
+  margin: 0;
+  color: var(--accent);
 }
 
 .event-graphic img {

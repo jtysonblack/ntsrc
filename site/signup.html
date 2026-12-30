@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>sign up — not that serious run club</title>
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -32,13 +32,14 @@
   -->
 
   <section class="hero">
-    <h1>the gordita gauntlet</h1>
-    <p class="tag">last year we did the crunchwrap classic. this year we're stepping it up (down?) with gorditas. same bit, more taco bell required.</p>
+    <h1>the frosty freezeout</h1>
+    <p class="tag">we've done the crunchwrap classic and the gordita gauntlet. now we're trading taco bell for wendy's. 10 miles, 4 wendy's, 1 frosty at each. january 30th in cleveland, tn. same bit, more brain freeze required.</p>
   </section>
 
   <section class="section event">
     <div class="event-graphic">
-      <img src="assets/gordita-gauntlet.png" alt="the gordita gauntlet 25k race graphic — a taco bell gordita running down a road past five taco bell locations toward a taco bell logo, with a sign reading 5 gorditas, 1 mission, no mercy">
+      <!-- placeholder graphic — swap assets/frosty-freezeout.png when the final one is ready -->
+      <img src="assets/frosty-freezeout.png" alt="the frosty freezeout graphic — a snowman in a red pigtail wig and red sneakers running while drinking a frosty, past signs for four wendy's stops, january 30th, cleveland tn">
     </div>
 
     <h2>sign up below</h2>
@@ -46,24 +47,37 @@
 
     <div class="form-embed">
       <iframe
-        src="https://docs.google.com/forms/d/e/1FAIpQLSecTUmNvnslNv5y12qvvmPM9ZRutpx0Fk57v6yuETnYDs6pUA/viewform?embedded=true"
-        title="gordita gauntlet sign up form">
+        src="https://docs.google.com/forms/d/e/1FAIpQLSf32zDbiLUw12Ff7N9hqLU8LwR6wlWMJBZTCSRlqXv_CR5hjw/viewform?embedded=true"
+        title="frosty freezeout sign up form">
         loading…
       </iframe>
     </div>
 
     <p class="note">
-      form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSecTUmNvnslNv5y12qvvmPM9ZRutpx0Fk57v6yuETnYDs6pUA/viewform" target="_blank" rel="noopener">open it in a new tab instead</a>.
+      form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSf32zDbiLUw12Ff7N9hqLU8LwR6wlWMJBZTCSRlqXv_CR5hjw/viewform" target="_blank" rel="noopener">open it in a new tab instead</a>.
     </p>
   </section>
 
-  <!-- past group runs — add a new <div class="event-graphic"> + caption each time one wraps -->
+  <!-- past group runs — add a new <div class="past-run"> (year, graphic, bio) each time one wraps -->
   <section class="section">
     <h2>past group runs</h2>
-    <div class="event-graphic">
-      <img src="assets/crunchwrap-classic.png" alt="the cleveland crunchwrap classic 25k graphic — a toasted crunchwrap against a taco bell logo">
+    <div class="past-runs">
+      <div class="past-run">
+        <h3 class="past-year">2026</h3>
+        <div class="event-graphic">
+          <img src="assets/gordita-gauntlet.png" alt="the gordita gauntlet 25k graphic — a taco bell gordita running down a road past five taco bell locations, with a sign reading 5 gorditas, 1 mission, no mercy">
+        </div>
+        <p>the gordita gauntlet. 25k, 5 taco bell stops, 5 gorditas, and zero mercy.</p>
+      </div>
+
+      <div class="past-run">
+        <h3 class="past-year">2025</h3>
+        <div class="event-graphic">
+          <img src="assets/crunchwrap-classic.png" alt="the cleveland crunchwrap classic 25k graphic — a toasted crunchwrap against a taco bell logo">
+        </div>
+        <p>the crunchwrap classic. 15 miles, 5 taco bell stops, 5 crunchwraps, 35 people who apparently thought that sounded fun.</p>
+      </div>
     </div>
-    <p>the crunchwrap classic. 15 miles, 5 taco bell stops, 5 crunchwraps, 35 people who apparently thought that sounded fun.</p>
   </section>
 
 </main>
