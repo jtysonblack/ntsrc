@@ -356,6 +356,12 @@ main {
   font-size: 0.95rem;
 }
 
+.receipt .line small {
+  display: block;
+  font-size: 0.8em;
+  opacity: 0.8;
+}
+
 .receipt .line span:last-child {
   text-align: right;
   white-space: nowrap;
@@ -432,6 +438,16 @@ main {
   max-width: 340px;
   margin: 3vh 0;
   transform: rotate(-2deg);
+}
+
+/* current event on the group runs page: tighter above, roomier below, a bit bigger */
+.section.event {
+  margin-top: 0;
+}
+
+.section.event > .event-graphic {
+  max-width: 400px;
+  margin: 0 0 7vh;
 }
 
 .past-runs {
